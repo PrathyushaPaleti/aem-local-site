@@ -47,11 +47,11 @@
     <vault.password>admin</vault.password>
     <frontend-maven-plugin.version>1.12.0</frontend-maven-plugin.version>
     <core.wcm.components.version>2.24.6</core.wcm.components.version>
-    <bnd.version>5.1.2</bnd.version>
+    <bnd.version>6.4.0</bnd.version>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
-    <aem.sdk.api>2024.10.18311.20241017T104455Z-240900</aem.sdk.api>
-    <aemanalyser.version>1.4.10</aemanalyser.version>
+    <aem.sdk.api>2026.11.29643.20261114T000343Z-261000</aem.sdk.api>
+    <aemanalyser.version>1.7.12</aemanalyser.version>
     <componentGroupName>AEM Local Site</componentGroupName>
   </properties>
   <build>
@@ -91,8 +91,8 @@
                   <version>[3.3.9,)</version>
                 </requireMavenVersion>
                 <requireJavaVersion>
-                  <message>Maven must be executed with a Java 11 JRE or higher.</message>
-                  <version>11</version>
+                  <message>Maven must be executed with a Java 21 JRE or higher.</message>
+                  <version>21</version>
                 </requireJavaVersion>
               </rules>
             </configuration>
@@ -104,8 +104,8 @@
         <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-compiler-plugin</artifactId>
         <configuration>
-          <release>11</release>
-                 
+          <release>21</release>
+
         </configuration>
       </plugin>
                           
