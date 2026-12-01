@@ -1,5 +1,5 @@
 // Dynamic relative API endpoint using the Doha (DOH) flight route selector chain [techrevel.blog]
-var API_URL = 'http://localhost:4504/content/aem-local-site/us/en/products/product-page/_jcr_content.destinationRoutes.json';
+var API_URL = 'http://localhost:4502/content/aem-local-site/us/en/products/product-page/_jcr_content.destinationRoutes.json';
 
 var currentTripType = 'RETURN';
 var currentCabinClass = 'ECONOMY';
